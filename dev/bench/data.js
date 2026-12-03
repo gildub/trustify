@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795727033530,
+  "lastUpdate": 1796293763311,
   "repoUrl": "https://github.com/gildub/trustify",
   "entries": {
     "Benchmark": [
@@ -17653,6 +17653,35 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/gildub/trustify/commit/2f9b4a566763c93c0073d66f1ab34b44568bbd53"
         },
         "date": 1795727031430,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Ingest DS3",
+            "value": 6,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "jfuller@redhat.com",
+            "name": "rh-jfuller",
+            "username": "rh-jfuller"
+          },
+          "committer": {
+            "email": "jfuller@redhat.com",
+            "name": "James Fuller",
+            "username": "rh-jfuller"
+          },
+          "distinct": true,
+          "id": "5d5b7e485009f847ca2ccfb99ca8180bb8675bbb",
+          "message": "perf(correlation): reduce evidence writes and stream verdict rebuilds\n\nDeduplicate PURL lookups, scoping, and evidence preparation. Store identical context-link sets once per SBOM and reuse them during resolution.\n\nStream complete evidence groups for full verdict rebuilds and recompute only dirty groups after targeted changes. Avoid temp spills in the hash-aware snapshot upsert and use the primary key for single-node reads.",
+          "timestamp": "2026-12-02T20:03:28Z",
+          "tree_id": "b7c0c11811995fac52a46a7151f35f8adbd8869b",
+          "url": "https://github.com/gildub/trustify/commit/5d5b7e485009f847ca2ccfb99ca8180bb8675bbb"
+        },
+        "date": 1796293761872,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
