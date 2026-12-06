@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796293763311,
+  "lastUpdate": 1796567749471,
   "repoUrl": "https://github.com/gildub/trustify",
   "entries": {
     "Benchmark": [
@@ -17687,6 +17687,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Ingest DS3",
             "value": 6,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "gilles@redhat.com",
+            "name": "gildub",
+            "username": "gildub"
+          },
+          "committer": {
+            "email": "gilles@redhat.com",
+            "name": "Gilles Dubreuil",
+            "username": "gildub"
+          },
+          "distinct": true,
+          "id": "f63d11f60f5d0a5ae357563834e1caf888505625",
+          "message": "address issues for keys query groups matching findings before pagination",
+          "timestamp": "2026-12-06T13:05:01Z",
+          "tree_id": "deb54e4d2a042e8d8dd519dcca03586cbe11d187",
+          "url": "https://github.com/gildub/trustify/commit/f63d11f60f5d0a5ae357563834e1caf888505625"
+        },
+        "date": 1796567746033,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Ingest DS3",
+            "value": 8,
             "unit": "s"
           }
         ]
