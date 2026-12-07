@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796592258942,
+  "lastUpdate": 1796649989166,
   "repoUrl": "https://github.com/gildub/trustify",
   "entries": {
     "Benchmark": [
@@ -17740,6 +17740,35 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/gildub/trustify/commit/dba065f1be85983eb0257a8ca125cb3cfcff98f8"
         },
         "date": 1796592256361,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Ingest DS3",
+            "value": 6,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ctron@dentrassi.de",
+            "name": "Jens Reimann",
+            "username": "ctron"
+          },
+          "committer": {
+            "email": "ctron@dentrassi.de",
+            "name": "Jens Reimann",
+            "username": "ctron"
+          },
+          "distinct": true,
+          "id": "4b6f2ef796615ab42561596d85ac7b673bdbddea",
+          "message": "fix(xtask): reject undersized verdict connection pools",
+          "timestamp": "2026-12-07T10:40:27Z",
+          "tree_id": "2c9cca17048848e019c7dcdf6cfe686165eee1e8",
+          "url": "https://github.com/gildub/trustify/commit/4b6f2ef796615ab42561596d85ac7b673bdbddea"
+        },
+        "date": 1796649987628,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
