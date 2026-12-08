@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796654827062,
+  "lastUpdate": 1796724690493,
   "repoUrl": "https://github.com/gildub/trustify",
   "entries": {
     "Benchmark": [
@@ -17803,6 +17803,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Ingest DS3",
             "value": 10,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ctron@dentrassi.de",
+            "name": "Jens Reimann",
+            "username": "ctron"
+          },
+          "committer": {
+            "email": "ctron@dentrassi.de",
+            "name": "Jens Reimann",
+            "username": "ctron"
+          },
+          "distinct": true,
+          "id": "78476b79c4b61025cef0111e0201bfc7d52ac330",
+          "message": "fix(correlation): include upstream freshness in verdict coverage",
+          "timestamp": "2026-12-07T14:57:45Z",
+          "tree_id": "07609871788b5a9b8af227b69b14540b4c09560d",
+          "url": "https://github.com/gildub/trustify/commit/78476b79c4b61025cef0111e0201bfc7d52ac330"
+        },
+        "date": 1796724688975,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Ingest DS3",
+            "value": 6,
             "unit": "s"
           }
         ]
