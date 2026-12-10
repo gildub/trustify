@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796724690493,
+  "lastUpdate": 1796919111436,
   "repoUrl": "https://github.com/gildub/trustify",
   "entries": {
     "Benchmark": [
@@ -17832,6 +17832,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Ingest DS3",
             "value": 6,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ctron@dentrassi.de",
+            "name": "Jens Reimann",
+            "username": "ctron"
+          },
+          "committer": {
+            "email": "ctron@dentrassi.de",
+            "name": "Jens Reimann",
+            "username": "ctron"
+          },
+          "distinct": true,
+          "id": "482ae46988f94ece590ca09b5b546ce5ec35f9ea",
+          "message": "feat(importer): allow explicitly configured HTTP OIDC issuers\n\nAssisted-by: Codex (GPT-6)",
+          "timestamp": "2026-12-10T16:40:50+01:00",
+          "tree_id": "cc23ab8e36543ccf4c63eaee16209900f25345a1",
+          "url": "https://github.com/gildub/trustify/commit/482ae46988f94ece590ca09b5b546ce5ec35f9ea"
+        },
+        "date": 1796919110191,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Ingest DS3",
+            "value": 7,
             "unit": "s"
           }
         ]
