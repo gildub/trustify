@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796919111436,
+  "lastUpdate": 1797519264683,
   "repoUrl": "https://github.com/gildub/trustify",
   "entries": {
     "Benchmark": [
@@ -17861,6 +17861,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Ingest DS3",
             "value": 7,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "00hf11@gmail.com",
+            "name": "Helio Frota",
+            "username": "helio-frota"
+          },
+          "committer": {
+            "email": "ctron@dentrassi.de",
+            "name": "Jens Reimann",
+            "username": "ctron"
+          },
+          "distinct": true,
+          "id": "afc18d33517514ced4ed9ac6811d4365f7a6951e",
+          "message": "chore(docs): fix typo",
+          "timestamp": "2026-12-17T12:46:34Z",
+          "tree_id": "125a80eaec74195916374f0d862364f6ab7b186d",
+          "url": "https://github.com/gildub/trustify/commit/afc18d33517514ced4ed9ac6811d4365f7a6951e"
+        },
+        "date": 1797519263278,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Ingest DS3",
+            "value": 9,
             "unit": "s"
           }
         ]
