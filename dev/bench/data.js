@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797614391142,
+  "lastUpdate": 1797985905769,
   "repoUrl": "https://github.com/gildub/trustify",
   "entries": {
     "Benchmark": [
@@ -17948,6 +17948,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "Ingest DS3",
             "value": 7,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ctron@dentrassi.de",
+            "name": "Jens Reimann",
+            "username": "ctron"
+          },
+          "committer": {
+            "email": "00hf11@gmail.com",
+            "name": "Helio Frota",
+            "username": "helio-frota"
+          },
+          "distinct": true,
+          "id": "74fff2f32caad3531dfbc54060a1d7175bed7d62",
+          "message": "fix(deps): update git2 to 0.22.0\n\nAssisted-by: Codex (GPT-6)",
+          "timestamp": "2026-12-22T11:41:01Z",
+          "tree_id": "2d4194d201776341da6c42877a9ce348120a5965",
+          "url": "https://github.com/gildub/trustify/commit/74fff2f32caad3531dfbc54060a1d7175bed7d62"
+        },
+        "date": 1797985903297,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Ingest DS3",
+            "value": 9,
             "unit": "s"
           }
         ]
